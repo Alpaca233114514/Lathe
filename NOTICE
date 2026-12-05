@@ -1,0 +1,10 @@
+Lathe
+Copyright 2026 Alpaca233114514 and Lathe contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository bundles the deterministic 1v1 game engine, referee, map definitions,
+and official sparring baselines in `kit/` from:
+  meow-ai-arena (https://github.com/chen-006/meow-ai-arena)
+  Copyright (c) 2026 meow-ai-arena contributors
+  Licensed under the MIT License (see `kit/LICENSE` and `THIRD_PARTY_NOTICES.md`).
