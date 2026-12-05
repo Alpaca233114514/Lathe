@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+dist/
+build/
+
+# Compiled binaries & shared libraries
+bin/
+*.exe
+*.so
+*.dll
+*.dylib
+*.o
+*.out
+*.eval.bin
+
+# Local arena runs, logs & scratch
+kit/runs/
+benchmarks/
+runs/
+outputs/
+tmp/
+*.log
+*.err
+*.replay.txt
+
+# Raw training checkpoints & uncompressed cache (keep released stripped weights/*.pt and cache/*.gz)
+cache/*.bin
+!weights/*.pt
+!weights/MANIFEST.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

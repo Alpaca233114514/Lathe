@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lathe-rl"
+version = "0.1.0"
+description = "Lathe: High-throughput C++17/PyTorch reinforcement learning & policy absorption training framework for deterministic 1v1 arena agents."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.24",
+    "torch>=2.1",
+]
+
+[project.urls]
+Homepage = "https://github.com/Alpaca233114514/Lathe"
+Repository = "https://github.com/Alpaca233114514/Lathe"
+
+[tool.setuptools.packages.find]
+include = ["lathe*"]
